@@ -39,7 +39,7 @@ screen lock when you need to protect access to your desktop.
 
 ## Requirements
 
-- GNOME Shell 45–50, on Wayland or X11
+- GNOME Shell 45–51. GNOME 51 was tested on Wayland.
 - systemd
 - polkit 0.106 or newer
 - Python 3 (standard library only)

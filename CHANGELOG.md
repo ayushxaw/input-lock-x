@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Support GNOME Shell 51. The shortcuts and PIN prompt stay the same.
 - Prevent installer migration from assigning GNOME's screen-lock shortcut to
   Input Lock X. Super+L remains available for the normal desktop lock screen.
 - Skip conflicting shortcuts from existing settings, even if GNOME's
